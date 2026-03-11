@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Saúde</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+🌸 Minha Rotina de Saúde 🌸
+</header>
+
+<div class="container">
+
+<button onclick="mostrar('agua')">💧 Beber Água</button>
+<button onclick="mostrar('treino')">🏃 Treinos</button>
+<button onclick="mostrar('habitos')">🍎 Hábitos</button>
+<button onclick="mostrar('sono')">😴 Sono</button>
+
+<div id="agua" class="card hidden">
+
+<h2>💧 Controle de Água</h2>
+
+<p>Beba 8 copos por dia</p>
+
+<div id="copos"></div>
+
+<div class="progress">
+<div class="progress-bar" id="barra"></div>
+</div>
+
+</div>
+
+<div id="treino" class="card hidden">
+
+<h2>🏃 Treinos da Semana</h2>
+
+<p>Segunda — Pernas</p>
+<p>Terça — Cardio</p>
+<p>Quarta — Abdômen</p>
+<p>Quinta — Braços</p>
+<p>Sexta — Glúteos</p>
+<p>Sábado — Caminhada</p>
+<p>Domingo — Descanso</p>
+
+</div>
+
+<div id="habitos" class="card hidden">
+
+<h2>🍎 Hábitos Saudáveis</h2>
+
+<label class="check"><input type="checkbox"> Comer frutas</label><br>
+<label class="check"><input type="checkbox"> Exercício</label><br>
+<label class="check"><input type="checkbox"> Sem refrigerante</label><br>
+<label class="check"><input type="checkbox"> Comer verduras</label><br>
+
+</div>
+
+<div id="sono" class="card hidden">
+
+<h2>😴 Controle de Sono</h2>
+
+<p>Dormiu 8 horas hoje?</p>
+
+<button onclick="dormi()">Sim</button>
+<button onclick="naoDormi()">Ainda não</button>
+
+<p id="resultadoSono"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
